@@ -95,9 +95,9 @@ On any post’s details page, I want to be able to see any comments that have be
 
 ## Update
 
-Comment text should be pre-populated with existing comment.  Upon successful client/server side validation, comment should immediately update and be visible.  Form should disappear and be replaced with the updated comment.
+Update comment form should be pre-populated with existing comment text.  Upon successful client/server side validation, comment should immediately update and be visible.  Form should disappear and be replaced with the updated comment.
 
-- when updating a comment, the comment textarea should appear where the original comment is displayed, hiding the original.  Replies can be edited the same way. 
+- when updating a comment, the comment form should appear where the original comment is displayed, hiding the original.  Replies can be edited the same way. 
 
 ## Delete
 
