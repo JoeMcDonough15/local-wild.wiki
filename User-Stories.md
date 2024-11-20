@@ -1,27 +1,26 @@
 # Homepage
 
-When viewing the landing page, I should see an image that occupies the entire viewport width and height with a black arrow on a contrasting white background that points down, letting me know I can tap or click it to a scroll position where the image is now out of view and I’m on a standard looking webpage.  This way the photograph will not be clipped by a header, but users will still have the ability to reach those options with a simple click or tap.
+When viewing the landing page, I should see an image that occupies the entire viewport width and height with a black arrow on a contrasting white background that points down, letting me know I can tap or click it to a scroll position where the image is now out of view and I’m on a standard looking webpage.  This way the photograph will not be clipped by a header, but users will still have the ability to reach those options with a simple click or tap.  Eventually, it would be cool to have this image randomly selected from most favorited images.  For MVP it can be the same image on refresh.
 
-The image could eventually be a carousel of automatically changing images that come from the top rated posts but for MVP it could be a single image.
+Once scrolled down past the image, either by mouse wheel or clicking the down button, I want to see a header that is fixed to the top of the viewport.  This header should stay visible no matter what page I’m on.  When logging out, the user should be redirected to the landing page, scrolled to the top, above where the header would be.
 
-The image(s) should fit the dimensions of the user’s device, so portrait image(s) for mobile screens and landscape image(s) for larger screens
+On the header, there should be a logo in the top left that redirects the user back to the homepage at the scroll position just below the introductory image.  On the right, the user should see create an account and sign back in options.  If logged in, the sign up button goes away and the log in button turns to log out.  If logged in, the user should see a navigation row in between the logo and logout buttons that have user only options.  
 
-Once scrolled past the image the user should see create an account and sign back in options
- Below that they should see all the posts for the site, paginated and sorted by newest first.  Eventually it would be cool to have the ability to sort them by highest number of favorites
+Below the header they should see all the posts for the site on a carousel, paginated and sorted by newest first.  Eventually it would be cool to have the ability to sort them by highest number of favorites.  It would be even better to grab the current user's location with permission and show all posts sorted by those with images taken closest to them, then by newest first.  For MVP I'll just have it be all of the images, sorted by newest first.
 
 Below that there should be a brief statement of the site’s mission
 
-Below that and at the bottom of every page, there should be a footer with some helpful links to wildlife conservation sites, wildlife photography equipment, and outdoor gear
+Below that and at the bottom of every page, there should be a footer with some helpful links to wildlife conservation sites, wildlife photography equipment, and outdoor gear.  These external links should open in new tabs to not interrupt the flow of the UX on the site.
 
+
+Below that should be a row with copyright on the left and social media icons on the right 
 
 
 # User Options
 
-Once I’m logged in, the button on the splash page image should disappear and I want to be able to see a header that is fixed to the top of the viewport.  This header should stay visible no matter what page I’m on provided I am logged in.  When logging out, the user should be redirected to the landing page, scrolled to the top, and the header should vanish, but the button that directs the user to scroll down with a click should reappear.
+The logged-in header on every view should allow me to access a navbar of options including:
 
-The logged-in header should allow me to access a menu of options including:
-
-- A logo in the top left that always redirects me back to the homepage with the header visible.
+- A logo in the top left that always redirects me back to the homepage scrolled down below the introduction image.
 
 - My Profile: a button that links to a page that displays what people see whenever they click on my username. The My Profile page should include: 
 
@@ -61,10 +60,9 @@ Upon client side validation passing the post should be created and I should be r
 
 ## Read
 
-- On the homepage, I should be able to see clickable image tiles for all posts, paginated and sorted by newest first
-- If I’m on a specific photographer’s page I should be able to see their profile plus all the posts they have made, also paginated and sorted by newest first
+- On the homepage, I should be able to see clickable image tiles for all posts displaying their image and caption text only, paginated and sorted by newest first
+- If I’m on a specific photographer’s page I should be able to see their profile details plus all the posts they have made, also paginated and sorted by newest first
 - Clicking any of post’s image tile should take me to the post’s details page
-- There should be a button to sort the posts that have the most favorites, both on the homepage and on a photographer’s profile page
 
 
 ## Update
@@ -76,33 +74,34 @@ updated metadata surrounding the post that was edited.
 
 ## Delete
 
-I should be able to click a delete button and then confirm or cancel.  If confirmed, the post should be removed from My Posts and should not show up in any searches or appear on the landing page
+I should be able to click a delete button and then confirm or cancel.  If confirmed, the post should be removed from My Posts and should not show up on the landing page
 
 
 # Comments
 
 ## Create
 
-Once I’m logged in, I want to see a button on any post’s details page that allows me to add a comment.  The button should take me to a form where I’m able to enter the following information:
+Once I’m logged in, I want to see a button on any post’s details page that allows me to add a comment.  The button should open up a form with a text area where I’m able to enter the following information:
 
 - required text for the comment represented by a textarea input
 
-There should be a button at the bottom of the form that submits it and says Add Comment or something to that effect
-Upon client side validation passing, the comment should be created and should immediately appear under that post
+When leaving a new comment, the comment textarea should appear just underneath the Comments header where we would see the first of any existing comments.
+
+There should be 2 buttons at the bottom of the form; one that submits it and says Add Comment or something to that effect and one that closes the textarea box, displaying any existing comments where the form was rendered. Upon client/server side validation passing, the comment should be created and should immediately appear at the top of that post's comments section, replacing the form
 
 ## Read
 
-On any post’s details page, I want to be able to see any comments that have been left for that comment.  They should display the comment text, the user
-who left the comment, and the date of the comment in a human readable format.
+On any post’s details page, I want to be able to see any comments that have been left for that comment sorted by newest at the top.  They should display the comment text, the user who left the comment, and the date of the comment in a human readable format.  Any replies to a top level comment should be displayed indented underneath the original comment.  Replies can only be made to top level comments by clicking the reply button next to a comment that I have not made.
 
 ## Update
 
-Comment text should be pre-populated with existing comment.  Upon successful client side validation, comment should immediately update.
+Comment text should be pre-populated with existing comment.  Upon successful client/server side validation, comment should immediately update and be visible.  Form should disappear and be replaced with the updated comment.
 
+- when updating a comment, the comment textarea should appear where the original comment is displayed, hiding the original.  Replies can be edited the same way. 
 
 ## Delete
 
-I should be able to click a delete button next to any comment I added without confirmation needed.  If that button is clicked, the comment should immediately disappear.
+I should be able to click a delete button next to any comment I added without confirmation needed.  If that button is clicked, the comment should immediately disappear.  Replies can be deleted the same way.
 
 # Favorites
 
