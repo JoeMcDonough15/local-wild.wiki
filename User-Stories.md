@@ -44,7 +44,7 @@ The logged-in header should allow me to access a menu of options including:
 # Posts
 
 
-Create
+## Create
 Once I’m logged in, I want to see a button that allows me to create my own post.  The button should take me to a form where I’m able to enter the following information:
 
 - a required title for the post 
@@ -59,7 +59,7 @@ Once I’m logged in, I want to see a button that allows me to create my own pos
 There should be a button at the bottom of the form that submits it and says Create My Post or something to that effect
 Upon client side validation passing the post should be created and I should be redirected to that post’s details page
 
-Read
+## Read
 
 - On the homepage, I should be able to see clickable image tiles for all posts, paginated and sorted by newest first
 - If I’m on a specific photographer’s page I should be able to see their profile plus all the posts they have made, also paginated and sorted by newest first
@@ -67,21 +67,22 @@ Read
 - There should be a button to sort the posts that have the most favorites, both on the homepage and on a photographer’s profile page
 
 
-Update
+## Update
 
 All the fields available in create, but pre-populated with any existing data, except for the image upload.  We should only be updating metadata; not the post itself, which is represented by its image.  To change an image, we would have to delete the post and create a new one.
 
 I’d like editing a post to be done through a modal, not a separate route.  When the modal closes, it confirms the update has happened and the user should see their
 updated metadata surrounding the post that was edited.
 
-Delete
+## Delete
 
 I should be able to click a delete button and then confirm or cancel.  If confirmed, the post should be removed from My Posts and should not show up in any searches or appear on the landing page
 
 
 # Comments
 
-Create
+## Create
+
 Once I’m logged in, I want to see a button on any post’s details page that allows me to add a comment.  The button should take me to a form where I’m able to enter the following information:
 
 - required text for the comment represented by a textarea input
@@ -89,31 +90,31 @@ Once I’m logged in, I want to see a button on any post’s details page that a
 There should be a button at the bottom of the form that submits it and says Add Comment or something to that effect
 Upon client side validation passing, the comment should be created and should immediately appear under that post
 
-Read
+## Read
 
 On any post’s details page, I want to be able to see any comments that have been left for that comment.  They should display the comment text, the user
 who left the comment, and the date of the comment in a human readable format.
 
-Update
+## Update
 
 Comment text should be pre-populated with existing comment.  Upon successful client side validation, comment should immediately update.
 
 
-Delete
+## Delete
 
 I should be able to click a delete button next to any comment I added without confirmation needed.  If that button is clicked, the comment should immediately disappear.
 
-Favorites
+# Favorites
 
-Create
+## Create
 
 Once logged in, I should be able to tap/click a heart icon to favorite any post.  Once that happens, that post should be added to the My Favorites section of my user menu
 
-Read
+## Read
 
 If I go to the My Favorites section of the user menu, I should be able to see any posts I have favorited.  I should also see a filled in heart icon on any post details page if I have marked that post as a favorite
 
-Delete
+## Delete
 
 If I tap/click the heart icon on any post that was already favorited, it should unfavorite it.  I should be able to do this from either a post’s details page or the My Favorites page.
 
@@ -122,11 +123,11 @@ If I tap/click the heart icon on any post that was already favorited, it should 
 # Google Maps API Pins 
 
 
-Create
+## Create
 
-Similar to creating a post but one note - client side validation should block a create post form being submitted with a lat field but not a lng field or vice versa.
+Similar to creating a post but one note - client side validation should block a create post form from being submitted with a lat field but not a lng field or vice versa.  Either both fields or neither should exist.
 
-Read
+## Read
 
 For any post that included the optional lat and lng fields, I should see a square map provided by the Google Maps API with a pin marking where the photo was taken so that if I want to try to capture the same subject, I can do so.  This would be most practical for photographs taken close to the current user’s location but the feature should be available for any post that includes the lat and lng fields.
 
@@ -134,23 +135,23 @@ For any post that included the optional lat and lng fields, I should see a squar
 
 # Messages
 
-Create
+## Create
 
 I should be able to send a message to any photographer through their profile page.
 The message should appear in the recipient’s inbox and the sender’s outbox
 
-Read
+## Read
 
 I should be able to access any message sent to me by clicking/tapping on an inbox. 
 I should be able to open the message and read its contents, and see who sent it to me.
 I should be able to view any message I sent in my outbox
 
-Update
+## Update
 
 A message’s text cannot be edited once sent however a message should be able to be marked as read once it is opened by its intended recipient
 This read/unread status should also be visible in the sender’s outbox
 
-Delete
+## Delete
 
 I should be able to delete any message from my inbox, but that wouldn’t delete it from the sender’s outbox
 I should be able to delete any message from my outbox, but that wouldn’t delete it from the recipient’s inbox if it has been read
