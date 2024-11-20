@@ -1,4 +1,4 @@
-Homepage
+# Homepage
 
 When viewing the landing page, I should see an image that occupies the entire viewport width and height with a black arrow on a contrasting white background that points down, letting me know I can tap or click it to a scroll position where the image is now out of view and I’m on a standard looking webpage.  This way the photograph will not be clipped by a header, but users will still have the ability to reach those options with a simple click or tap.
 
@@ -15,7 +15,7 @@ Below that and at the bottom of every page, there should be a footer with some h
 
 
 
-User Options
+# User Options
 
 Once I’m logged in, the button on the splash page image should disappear and I want to be able to see a header that is fixed to the top of the viewport.  This header should stay visible no matter what page I’m on provided I am logged in.  When logging out, the user should be redirected to the landing page, scrolled to the top, and the header should vanish, but the button that directs the user to scroll down with a click should reappear.
 
@@ -41,7 +41,7 @@ The logged-in header should allow me to access a menu of options including:
 
 
 
-Posts
+# Posts
 
 
 Create
@@ -79,7 +79,7 @@ Delete
 I should be able to click a delete button and then confirm or cancel.  If confirmed, the post should be removed from My Posts and should not show up in any searches or appear on the landing page
 
 
-Comments
+# Comments
 
 Create
 Once I’m logged in, I want to see a button on any post’s details page that allows me to add a comment.  The button should take me to a form where I’m able to enter the following information:
@@ -119,7 +119,7 @@ If I tap/click the heart icon on any post that was already favorited, it should 
 
 
 
-Google Maps API Pins 
+# Google Maps API Pins 
 
 
 Create
@@ -132,7 +132,7 @@ For any post that included the optional lat and lng fields, I should see a squar
 
 
 
-Messages
+# Messages
 
 Create
 
@@ -157,7 +157,7 @@ I should be able to delete any message from my outbox, but that wouldn’t delet
 I should be able to unsend (delete) any message from my outbox and it should delete from the recipient’s inbox if it has not yet been read
 
 
-Insight Wildlife AI API
+# Insight Wildlife AI API
 
 This feature would be used to verify that any image reaching the server as part of a post request must have a wildlife subject (not blank or human).
 Any image that fails should return a helpful error message informing the user that their post must contain wildlife (animals, birds, insects)
