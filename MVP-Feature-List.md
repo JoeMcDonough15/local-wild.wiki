@@ -5,4 +5,4 @@ Feature List
 - Favorites (bonus)
 - Google Maps API Pins (bonus)
 - Messages (wishlist)
-- Wildlife Insights AI (wishlist)
+- Wildlife Insights AI photo verification (wishlist)
