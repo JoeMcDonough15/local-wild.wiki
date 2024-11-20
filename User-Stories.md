@@ -118,20 +118,6 @@ If I go to the My Favorites section of the user menu, I should be able to see an
 If I tap/click the heart icon on any post that was already favorited, it should unfavorite it.  I should be able to do this from either a post’s details page or the My Favorites page.
 
 
-
-# Google Maps API Pins 
-
-
-## Create
-
-Similar to creating a post but one note - client side validation should block a create post form from being submitted with a lat field but not a lng field or vice versa.  Either both fields or neither should exist.
-
-## Read
-
-For any post that included the optional lat and lng fields, I should see a square map provided by the Google Maps API with a pin marking where the photo was taken so that if I want to try to capture the same subject, I can do so.  This would be most practical for photographs taken close to the current user’s location but the feature should be available for any post that includes the lat and lng fields.
-
-
-
 # Messages
 
 ## Create
@@ -155,6 +141,20 @@ This read/unread status should also be visible in the sender’s outbox
 I should be able to delete any message from my inbox, but that wouldn’t delete it from the sender’s outbox
 I should be able to delete any message from my outbox, but that wouldn’t delete it from the recipient’s inbox if it has been read
 I should be able to unsend (delete) any message from my outbox and it should delete from the recipient’s inbox if it has not yet been read
+
+
+# Google Maps API Pins 
+
+
+## Create
+
+The availability of a map/pin component would be determined when creating a post by having the user include lat and lng fields
+- client side validation should block a create post form from being submitted with a lat field but not a lng field or vice versa.  Either both fields or neither should exist.
+
+## Read
+
+For any post that included the optional lat and lng fields, on that post's details page I should see a square map provided by the Google Maps API with a pin marking where the photo was taken so that if I want to try to capture the same subject, I can do so.  It would be great to be able to get directions to the pin drop from my current location.  This would be most practical for photographs taken close to the current user’s location but the feature should be available for any post that includes the lat and lng fields.
+
 
 
 # Insight Wildlife AI API
