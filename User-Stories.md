@@ -91,7 +91,7 @@ There should be 2 buttons at the bottom of the form; one that submits it and say
 
 ## Read
 
-On any post’s details page, I want to be able to see any comments that have been left for that comment sorted by newest at the top.  They should display the comment text, the user who left the comment, and the date of the comment in a human readable format.  Any replies to a top level comment should be displayed indented underneath the original comment.  Replies can only be made to top level comments by clicking the reply button next to a comment that I have not made.
+On any post’s details page, I want to be able to see any comments that have been left for that comment sorted by newest at the top.  They should display the comment text, the user who left the comment, and the date of the comment in a human readable format.  Any replies to a top level comment should be displayed indented underneath the original comment.  Replies can only be made to top level comments by clicking the reply button next to a comment that I have not left.
 
 ## Update
 
