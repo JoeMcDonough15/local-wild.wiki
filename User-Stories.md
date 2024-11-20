@@ -62,7 +62,7 @@ Upon client side validation passing the post should be created and I should be r
 
 - On the homepage, I should be able to see clickable image tiles for all posts displaying their image and caption text only, paginated and sorted by newest first
 - If I’m on a specific photographer’s page I should be able to see their profile details plus all the posts they have made, also paginated and sorted by newest first
-- Clicking any of post’s image tile should take me to the post’s details page
+- Clicking anywhere on a post’s image/caption tile should take me to the post’s details page
 
 
 ## Update
